@@ -21,11 +21,14 @@ Religion is a source of rules of conduct for a character who has a certain faith
 In order to create your religion you need to have some basic skills in working with XML files and have an idea of how mods work in RimWorld. An excellent tutorial for those who come across Rimworld modding for the first time is presented here (LINK).
 To start creating a religion you need to create a new XML file in which you want to put the following code:
 Any XML file must contain the following tags:
-`<?xml version="1.0" encoding="utf-8" ?>`
-`<Defs>`
-`…`
-`</Defs>	`
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+…
+</Defs>
+```
 We will write our code inside this tags:
+```xml
 <ReligionsOfRimworld.ReligionDef>
 		<defName>YourReligionDefName</defName>
 		<label>YourReligionLabel</label>
@@ -35,6 +38,6 @@ We will write our code inside this tags:
 			…settings list defNames…
 		</settingsDefs>
 	</ReligionsOfRimworld.ReligionDef>
-
+```
 **groupTag **– tag of religion group.
 **settingsDefs **– list of religion settings.
