@@ -1,5 +1,3 @@
-# Religion
-
 Religion is a source of rules of conduct for a character who has a certain faith. Religion influences many aspects of a character’s life and has the following parameters:
 
 * Piety
