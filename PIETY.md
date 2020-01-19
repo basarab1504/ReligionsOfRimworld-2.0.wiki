@@ -19,6 +19,7 @@ Piety level will decrease over time. Piety of pawn not interacted with any relig
 ### Avaliable default defs
 **pietyNeed**:
 * Piety
+
 **needThought**:
 * RoR_ThoughtNeedPiety
 
