@@ -39,5 +39,5 @@ We will write our code inside this tags:
 		</settingsDefs>
 	</ReligionsOfRimworld.ReligionDef>
 ```
-**groupTag** – tag of religion group.
-**settingsDefs** – list of religion settings.
+* **groupTag** – tag of religion group.
+* **settingsDefs** – list of religion settings.
