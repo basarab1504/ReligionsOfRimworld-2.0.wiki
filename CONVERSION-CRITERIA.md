@@ -41,17 +41,17 @@ We still want to make criteria for «Followers of Great Bloody Demon» religion:
 ```xml
 <li Class="ReligionsOfRimworld.ReligionCriteria_Hediff">
 	<Criteria>BionicEye</Criteria>
-<importance>Important</importance>
-<shouldHave>true</shouldHave>			
+	<importance>Important</importance>
+	<shouldHave>true</shouldHave>			
 </li>
 <li Class="ReligionsOfRimworld.ReligionCriteria_Trait">
 	<Criteria>Cannibal</trait>
-<importance>Critical</importance>
-<shouldHave>true</shouldHave>			
+	<importance>Critical</importance>
+	<shouldHave>true</shouldHave>			
 </li>
 <li Class="ReligionsOfRimworld.ReligionCriteria_Trait">
 	<Criteria>Kind</Criteria>
-<importance>Regular</importance>
-<shouldHave>false</shouldHave>			
+	<importance>Regular</importance>
+	<shouldHave>false</shouldHave>			
 </li>
 ```
