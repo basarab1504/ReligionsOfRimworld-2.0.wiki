@@ -16,7 +16,8 @@ Piety level will decrease over time. Piety of pawn not interacted with any relig
 * **pietyNeed** – defname of your religion need def. 
 * **needThought** (optional) – thought that a pawn having depending on piety level 
 
-### Avaliable default defs
+### Avaliable defs
+
 **pietyNeed**:
 * Piety
 
