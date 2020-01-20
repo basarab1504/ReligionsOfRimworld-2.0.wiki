@@ -42,6 +42,10 @@ Let's create situational piety
 	</stages>
 </ReligionsOfRimworld.PietyDef>
 ```
-**workerClass** - Put the handler of your piety (use this LIST)
+**workerClass** - Put the handler of your piety
+
+**Avaliable workerClasses:**
+* PietyWorker_Apparel
+* PietyWorker_ApparelStuff
 
 **pietyOffset** - Your piety increases or decreases by this value (ranges from -100 to 100)
