@@ -9,8 +9,8 @@ There are two types of Piety:
 * Piety situational: continues until the cause exists (wearing banned apparel)
 
 Let'a create piety memory:
-<ReligionsOfRimworld.PietyDef>
 ```xml
+<ReligionsOfRimworld.PietyDef>
 	<defName>PietyDefName</defName>
 	<durationDays>1</durationDays>
 	<stages>
