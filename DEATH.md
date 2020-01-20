@@ -22,7 +22,7 @@ No need to use subject tag here because a dead pawn doesn’t have to gain any t
 </ReligionsOfRimworld.ReligionSettingsDef>
 ```
 
-Avaliable defs
+### Avaliable defs
 
 **Thought**
 * RoR_ThoughtDeathBad
