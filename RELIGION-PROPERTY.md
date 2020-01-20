@@ -76,3 +76,12 @@ Table below will help you to choose a proper tag for your settings:
 | Settings | Tags | thought as subject | opinion as subject | piety as subject | thought as witness | opinion as witness  | piety as witness |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Opinion | ReligionProperty_ReligionGroupDef, ReligionProperty_ReligionDef | no | no | no | no | yes | no |
+| Kill | All | yes | no | yes | yes | yes (about killer) | yes |
+| Death | All | no | no | no | yes | no | yes |
+| Food | ReligionProperty_ThingDef | yes | no | yes | no | no | no |
+| Weapon | ReligionProperty_ThingDef | yes | no | yes | yes | no | yes |
+| Apparel and its stuff | ReligionProperty_ThingDef | yes | no | yes | no | no | no |
+| Activities* | ReligionProperty_ActivityTaskDef | yes | no | yes | yes | no | yes |
+| Pray | ReligionProperty_JobDef | yes | no | yes | no | no | no |
+
+* Subject here is a preacher and witness is a parishioner
