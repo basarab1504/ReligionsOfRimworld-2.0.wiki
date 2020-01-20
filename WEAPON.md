@@ -20,8 +20,8 @@ You can specify how killing someone with a certain weapon affects your pawn.
 ### Avaliable defs
 
 **Thought**
-RoR_ThoughtWeaponKillBad
-RoR_ThoughtFoodGood
+* RoR_ThoughtWeaponKillBad
+* RoR_ThoughtFoodGood
 
 **Piety**
 * RoR_PietyWeaponKillBad
