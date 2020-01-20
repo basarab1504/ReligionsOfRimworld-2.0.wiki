@@ -24,6 +24,7 @@ Let'a create piety memory:
 </ReligionsOfRimworld.PietyDef>
 ```
 **durationDays** – use fractional values if you want to specify duratuon less than a day (e.g. 12 hours = 0.5 day)
+
 **pietyOffset** - your piety increases or decreases by this value (ranges from -100 to 100)
 
 Let's create situational piety
@@ -42,4 +43,5 @@ Let's create situational piety
 </ReligionsOfRimworld.PietyDef>
 ```
 **workerClass** - Put the handler of your piety (use this LIST)
+
 **pietyOffset** - Your piety increases or decreases by this value (ranges from -100 to 100)
