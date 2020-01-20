@@ -73,6 +73,6 @@ If you don’t select the category then it will be sat as Everyone by default. F
 
 Table below will help you to choose a proper tag for your settings:
 
-| Settings | Tags | Subject | Witness |
+| Settings | Tags | thought as subject | opinion as subject | piety as subject | thought as witness | opinion as witness  | piety as witness |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a | b | thought | opinion | piety | thought | opinion | piety |
+| Opinion | ReligionProperty_ReligionGroupDef, ReligionProperty_ReligionDef | no | no | no | no | yes | no |
