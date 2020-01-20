@@ -14,5 +14,4 @@ We are strongly advise you to use some tag-prefix or something like an abbreviat
 		…settings functionality…
 	</settings>
 </ReligionsOfRimworld.ReligionSettingsDef>
-</ReligionsOfRimworld.PietyDef>
 ```
