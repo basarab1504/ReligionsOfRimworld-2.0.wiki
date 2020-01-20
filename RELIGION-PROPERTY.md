@@ -75,3 +75,4 @@ Table below will help you to choose a proper tag for your settings:
 
 | Setttings | Tags | Subject | Witness |
 | a | b | thought | opinion | piety | thought | opinion | piety |
+| --- | --- | --- | --- | --- | --- | --- | --- |
