@@ -11,6 +11,8 @@ You are free to select every aspect of this event and how pawns should reflect o
 
 ### Modding
 
+**PUT A LABEL AND DESCRIPTION (optional) IF YOU WANT YOUR RELIGION to be DISPLAYED IN RELIGION MENU CORRECTLY.**
+
 You can see, that is why Property has two categories:
 
 1. **defaultProperty** - for example you want pawn to gain Piety every time he eats. Put your lines into defaultProperty.
@@ -68,3 +70,8 @@ If you don’t select the category then it will be sat as Everyone by default. F
 **opinionThought** - opinion thought your pawn gains.
 
 **piety** - piety your pawn gains.
+
+Table below will help you to choose a proper tag for your settings:
+
+| Setttings | Tags | Subject | Witness |
+| a | b | thought | opinion | piety | thought | opinion | piety |
