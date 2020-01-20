@@ -74,6 +74,5 @@ If you don’t select the category then it will be sat as Everyone by default. F
 Table below will help you to choose a proper tag for your settings:
 
 | Settings | Tags | Subject | Witness |
-| --- | --- | --- | --- |
-| a | b | thought | opinion | piety | thought | opinion | piety |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| a | b | thought | opinion | piety | thought | opinion | piety |
