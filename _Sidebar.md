@@ -5,8 +5,8 @@
 * [Religion def](https://github.com/basarab1504/ReligionsOfRimworld-2.0/wiki/RELIGION-DEF-EXAMPLE)
 
 **Religion**
-* [Religion](https://github.com/basarab1504/ReligionsOfRimworld-2.0/wiki/1.-RELIGION)
-* [Religion Group](https://github.com/basarab1504/ReligionsOfRimworld-2.0/wiki/2.-RELIGION-GROUP)
+* [Religion](https://github.com/basarab1504/ReligionsOfRimworld-2.0/wiki/RELIGION)
+* [Religion Group](https://github.com/basarab1504/ReligionsOfRimworld-2.0/wiki/RELIGION-GROUP)
 * [Religion Settings](https://github.com/basarab1504/ReligionsOfRimworld-2.0/wiki/RELIGION-SETTINGS)
 
 **Piety**
