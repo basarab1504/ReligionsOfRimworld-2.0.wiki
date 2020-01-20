@@ -1,5 +1,5 @@
 **Home**
-[Home](https://github.com/basarab1504/ReligionsOfRimworld-2.0/wiki/HOME)
+* [Home](https://github.com/basarab1504/ReligionsOfRimworld-2.0/wiki/HOME)
 
 **Examlple**
 * [Religion def](https://github.com/basarab1504/ReligionsOfRimworld-2.0/wiki/RELIGION-DEF-EXAMPLE)
