@@ -5,12 +5,12 @@ Your pawns can have some certain opinion about something and that affects on the
 One of the main tools you can play with is the social settings. The System of the social settings gives you control over many aspects of your pawns’ life.
 
 Use social settings if you want to specify:
-* убийства (RoRKillSettingsBase)
-* смерть (RoRDeathSettingsBase)
-* еда (RoRFoodSettingsBase)
-* убийства из оружия (RoRWeaponSettingsBase)
-* мнение (RoROpinionSettingsBase)
-* одежда (RoRApparelSettingsBase)
+* kills (RoRKillSettingsBase)
+* death (RoRDeathSettingsBase)
+* food (RoRFoodSettingsBase)
+* weapon kill (RoRWeaponSettingsBase)
+* opinion (RoROpinionSettingsBase)
+* apparel (RoRApparelSettingsBase)
 
 Firstly, let’s talk about structure of the Social settings file:
 ```xml
