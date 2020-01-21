@@ -1,4 +1,4 @@
-Religion setting is a functional unit of your religion. Every setting you chosed players could find in codex placed in Religion tab. 
+Religion setting is a functional unit of your religion. Every setting you choose, players can find in codex placed in Religion tab.
 
 ### Modding
 
