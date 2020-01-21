@@ -1,5 +1,4 @@
-Property is a unit of reflection and perception on something that happened.  you have to specify piety offsets only From our way of making religions. And the piety defines mood offset. That's the way we recommend you to create your Religion Properties.
-
+Properties reflect how pawns perceive events around them through the lens of their religion. You have to specify these properties when making a religion. The level of piety defines the mood offset, so you will have to set it carefully.
 But you are free to add the mood affection directly.
 
 Let's clarify how all the things work: there is an event (e.g. someone was killed). And what we have here:
