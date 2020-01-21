@@ -1,4 +1,4 @@
-The Piety value ranges from 0 to 100. The Player mission is to keep the piety level on the Satisfied level at least to avoid a bad mood.
+The Piety value ranges from 0 to 100. The player's mission is to keep the piety level at "Satisfied" to avoid mood penalties.
 
 Your characters create memories of their deeds Doing virtues and sins. Your pawn will reflect on killing a holy animal, wearing apparel from stuff which isn’t allowed etc.
 
