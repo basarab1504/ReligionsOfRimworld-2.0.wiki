@@ -7,9 +7,9 @@ For such purposes, you are able to make criteria of for these types:
 
 ### Modding
 ```xml
-<ReligionsOfRimworld.ReligionSettingsDef ParentName="RoRJoiningRestrictionBase">
+<ReligionsOfRimworld.ReligionSettingsDef ParentName="RoRJoiningCriteriaBase">
 	<defName> YourReligionSettingsDefName </defName>
-	<settings Class="ReligionsOfRimworld.ReligionSettings_JoiningRestriction">
+	<settings Class="ReligionsOfRimworld.ReligionSettings_JoiningCriteria">
 		<criteria>
 			<li Class="ReligionsOfRimworld.ReligionCriteria_СlassName">
 				<Criteria>…</Criteria>
