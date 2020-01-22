@@ -11,7 +11,7 @@ For such purposes, you are able to make criteria of for these types:
 	<defName> YourReligionSettingsDefName </defName>
 	<settings Class="ReligionsOfRimworld.ReligionSettings_JoiningCriteria">
 		<criteria>
-			<li Class="ReligionsOfRimworld.ReligionCriteria_СlassName">
+			<li Class="ReligionsOfRimworld.JoiningCriteria_СlassName">
 				<Criteria>…</Criteria>
 				<importance>Important</importance>
 				<shouldHave>true</shouldHave>				
@@ -22,9 +22,9 @@ For such purposes, you are able to make criteria of for these types:
 ```
 
 You choose the type by a class you put in a criteria: 
-* ReligionCriteria_Gender
-* ReligionCriteria_Hediff - if you want select any body implants/deseases
-* ReligionCriteria_Trait
+* JoiningCriteria_Gender
+* JoiningCriteria_Hediff - if you want select any body implants/deseases
+* JoiningCriteria_Trait
 
 **importance** - critical importance is a 100% chance to your pawn fits or does not fit this criteria and Low is 25%.
 
@@ -39,17 +39,17 @@ There is 4 level of importance:
 We still want to make criteria for «Followers of Great Bloody Demon» religion:
 
 ```xml
-<li Class="ReligionsOfRimworld.ReligionCriteria_Hediff">
+<li Class="ReligionsOfRimworld.JoiningCriteria_Hediff">
 	<Criteria>BionicEye</Criteria>
 	<importance>Important</importance>
 	<shouldHave>true</shouldHave>			
 </li>
-<li Class="ReligionsOfRimworld.ReligionCriteria_Trait">
+<li Class="ReligionsOfRimworld.JoiningCriteria_Trait">
 	<Criteria>Cannibal</trait>
 	<importance>Critical</importance>
 	<shouldHave>true</shouldHave>			
 </li>
-<li Class="ReligionsOfRimworld.ReligionCriteria_Trait">
+<li Class="ReligionsOfRimworld.JoiningCriteria_Trait">
 	<Criteria>Kind</Criteria>
 	<importance>Regular</importance>
 	<shouldHave>false</shouldHave>			
