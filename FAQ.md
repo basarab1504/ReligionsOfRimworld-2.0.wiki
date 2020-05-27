@@ -1,4 +1,5 @@
 __**Religions**__
+
 **How Religions Interact With Your Pawns**
 
 **How religion affects pawn relations**
@@ -12,6 +13,7 @@ The religions tab within your pawn’s menus essentially overviews their religio
 
 
 __**Piety**__
+
 **Understanding Piety**
 
 **How piety works**
@@ -25,6 +27,7 @@ Piety gain is encompassed entirely within the religion the pawn is following, so
 
 
 __**Praying**__
+
 **Daily Rituals of Religious Pawns**
 
 **What is praying?**
@@ -35,6 +38,7 @@ Pawns will start praying when there is a holy building present in the colony.
 
 
 __**Activities**__
+
 **How to Organize a Schedule**
 
 **What is a worship**
@@ -54,6 +58,7 @@ Sacrifice material is designated by the applicable religions. You can find out w
 
 
 __**Buildings**__
+
 **Building a Temple**
 
 **Main buildings**
