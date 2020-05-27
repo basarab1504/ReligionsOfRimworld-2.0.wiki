@@ -1,5 +1,4 @@
-**Religions**
-
+### Religions### 
 How Religions Interact With Your Pawns
 
 **How religion affects pawn relations**
