@@ -18,7 +18,7 @@ If you want to use it, you need to create the appropriate setting:
 		</property>
 	</settings>
 </ReligionsOfRimworld.ReligionSettingsDef>
-```xml
+```
 
 **prayNeed** - need, the scale of which will gradually fall, and replenish when the character is praying.
 
