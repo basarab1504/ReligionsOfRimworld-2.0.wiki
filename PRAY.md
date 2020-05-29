@@ -27,7 +27,7 @@ If you want to use it, you need to create the appropriate setting:
 ### Avaliable defs
 
 **prayNeed**
-*Pray
+* Pray
 
 **Job**
 * PrayJob
